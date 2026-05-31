@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: chileoj-code-sandbox
+
+server:
+  port: 8090
